@@ -1,6 +1,6 @@
 # packages/ml
 
-Machine learning models and training utilities for the Aegis Baltic Analysis monorepo.
+Machine learning models and training utilities for the DSC Monorepo Template monorepo.
 
 ## Overview
 

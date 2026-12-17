@@ -1,7 +1,7 @@
 [project]
 name = "ml"
 version = "0.1.0"
-description = "Machine learning models and training utilities for the Aegis Baltic Analysis monorepo"
+description = "Machine learning models and training utilities for the DSC Monorepo Template"
 requires-python = ">=3.12"
 dependencies = [
   "core",

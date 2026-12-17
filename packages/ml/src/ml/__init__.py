@@ -1,4 +1,4 @@
-"""Machine learning models and training utilities for the Aegis Baltic Analysis monorepo.
+"""Machine learning models and training utilities for the DSC Monorepo Template monorepo.
 
 Provides Polars 2.1 lazy feature loaders, PyTorch 2.15 models,
 leak-free evaluation harnesses, and static browser Parquet exporters.

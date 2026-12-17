@@ -1,4 +1,4 @@
-"""PyTorch 2.15 models for Aegis Baltic Analysis.
+"""PyTorch 2.15 models for DSC Monorepo Template.
 
 Provides leak-free model definitions with deterministic initialization
 and checkpoint utilities for training and inference on Apple Silicon
