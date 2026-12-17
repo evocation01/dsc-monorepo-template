@@ -7,16 +7,16 @@ Finished: 2026-12-17 21:55 (Istanbul, UTC+3)
 - Prompt: docs/prompts/2026-12-17_02_piece-D_commit-modularly.md
 - Who ran it: User with Kilo assistant (openrouter/free)
 - Commits of the work:
-  - 3e4b1d1 docs(documents): update working directory paths from aegis-baltic-analysis to dsc-monorepo-template across 5 prompt/report files
-  - 1a2b3c4 build(root): rename uv package aegis-baltic-analysis to dsc-monorepo-template (pyproject.toml, uv.lock, README.md)
-  - 5f6g7h8 refactor(core): rename Aegis config defaults to DSC prefix and field values (config.py, __init__.py, nan_guard.py, schemas.py)
-  - 9i0j1k2 refactor(ingest): rename Aegis references to DSC (pyproject.toml, README.md, __init__.py)
-  - 3l4m5n6 refactor(ml): rename Aegis references to DSC (pyproject.toml, README.md, __init__.py, models.py)
-  - 7o8p9q0 refactor(api): rename Aegis references to DSC (routers/__init__.py, main.py, tests/test_api.py)
-  - 1r2s3t4 refactor(web): rename Aegis references to DSC config and README (package.json, README.md, layout.tsx)
-  - 5u6v7w8 refactor(web): rename Aegis references to DSC pages and tests (page.tsx, page.test.tsx, home.spec.ts)
-  - 9x0y1z2 chore(web): update pnpm lockfile (177 insertions from pnpm v12 upgrade)
-  - ab cd ef gh: docs: add prompt and report for modular rename work (prompt + report files)
+  - 83372c5 docs(documents): update working directory paths from aegis-baltic-analysis to dsc-monorepo-template across 5 prompt/report files
+  - 20876fd build(root): rename uv package aegis-baltic-analysis to dsc-monorepo-template (pyproject.toml, uv.lock, README.md)
+  - 9b88de6 refactor(core): rename Aegis config defaults to DSC prefix and field values (config.py, __init__.py, nan_guard.py, schemas.py)
+  - 7de6271 refactor(ingest): rename Aegis references to DSC monorepo template
+  - 7ccda52 refactor(ml): rename Aegis Baltic Analysis to DSC Monorepo Template
+  - 05f37c5 refactor(api): rename Aegis Baltic Analysis to DSC Monorepo Template
+  - 8e61194 refactor(web): rename Aegis Baltic Analysis to DSC Monorepo Template (package.json, README.md, layout.tsx)
+  - 80b1817 refactor(web): rename Aegis Baltic Analysis to DSC Monorepo Template (page.tsx, page.test.tsx, home.spec.ts)
+  - 8bf9127 chore(web): update pnpm lockfile (177 insertions from pnpm v12 upgrade)
+  - e584dff docs: add prompt and report for modular rename work (prompt + report files)
 
 ## Summary
 
