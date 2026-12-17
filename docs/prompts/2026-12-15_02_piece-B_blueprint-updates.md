@@ -10,6 +10,6 @@ do the blueprint updates. For tests, do whichever is better for future of the pr
 
 <environment_details>
 Message time: 2026-12-15T16:55:43Z
-Working directory: /Users/hakan/Coding/02-personal/aegis-baltic-analysis
-Workspace root folder: /Users/hakan/Coding/02-personal/aegis-baltic-analysis
+Working directory: /Users/hakan/Coding/02-personal/dsc-monorepo-template
+Workspace root folder: /Users/hakan/Coding/02-personal/dsc-monorepo-template
 </environment_details>

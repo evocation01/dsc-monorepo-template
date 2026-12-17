@@ -15,7 +15,7 @@ Finished: 2026-12-11 17:35 (Istanbul, UTC+3)
   - 733807d docs: add prompt and report files per AGENTS.md documentation rules (report's own commit)
 
 ## Summary
-Fixed linting (`ruff format`, `ruff check`), static type checking (`basedpyright`), and test validation (`pytest`) across the `aegis-baltic-analysis` monorepo. All validations pass: 27 files already formatted, all ruff checks pass, 0 basedpyright errors/warnings/notes, and 21 pytest tests pass at 93% coverage (threshold 90%).
+Fixed linting (`ruff format`, `ruff check`), static type checking (`basedpyright`), and test validation (`pytest`) across the `dsc-monorepo-template` monorepo. All validations pass: 27 files already formatted, all ruff checks pass, 0 basedpyright errors/warnings/notes, and 21 pytest tests pass at 93% coverage (threshold 90%).
 
 ## Files added or changed
 

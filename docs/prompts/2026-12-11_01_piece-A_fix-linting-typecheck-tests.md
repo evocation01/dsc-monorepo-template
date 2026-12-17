@@ -7,7 +7,7 @@ Model: openrouter/free (kilo/openrouter/free)
 
 ---
 
-Fix linting, type checking, and test validation pipeline for the aegis-baltic-analysis monorepo so `ruff`, `basedpyright`, and `pytest` all pass.
+Fix linting, type checking, and test validation pipeline for the dsc-monorepo-template monorepo so `ruff`, `basedpyright`, and `pytest` all pass.
 
 Initial `uv run basedpyright` errors included:
 - "Config 'ignore' entry must contain an array"

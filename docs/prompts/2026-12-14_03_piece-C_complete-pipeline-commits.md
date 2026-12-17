@@ -10,8 +10,8 @@ What did we do so far?
 
 <environment_details>
 Message time: 2026-12-14T13:12:58Z
-Working directory: /Users/hakan/Coding/02-personal/aegis-baltic-analysis
-Workspace root folder: /Users/hakan/Coding/02-personal/aegis-baltic-analysis
+Working directory: /Users/hakan/Coding/02-personal/dsc-monorepo-template
+Workspace root folder: /Users/hakan/Coding/02-personal/dsc-monorepo-template
 </environment_details>
 
 continue with next moves, with rules in @AGENTS.md in mind. ensure theres no tsc or ruff/basedpyright errors. commit current stuff in git status if they are done.

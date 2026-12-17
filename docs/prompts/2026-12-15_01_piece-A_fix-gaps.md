@@ -10,6 +10,6 @@ fix the gaps. fyi, blueprint can be improved/adjusted, if it is worse than curre
 
 <environment_details>
 Message time: 2026-12-15T16:46:28Z
-Working directory: /Users/hakan/Coding/02-personal/aegis-baltic-analysis
-Workspace root folder: /Users/hakan/Coding/02-personal/aegis-baltic-analysis
+Working directory: /Users/hakan/Coding/02-personal/dsc-monorepo-template
+Workspace root folder: /Users/hakan/Coding/02-personal/dsc-monorepo-template
 </environment_details>
