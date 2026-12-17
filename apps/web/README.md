@@ -1,6 +1,6 @@
 # apps/web
 
-Next.js App Router frontend for the Aegis Baltic Analysis monorepo.
+Next.js App Router frontend for the DSC Monorepo Template monorepo.
 
 ## Overview
 

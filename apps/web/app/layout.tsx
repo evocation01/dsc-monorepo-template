@@ -3,7 +3,7 @@ import "./globals.css"
 import type { ReactElement } from "react"
 
 export const metadata: Metadata = {
-  title: "Aegis Baltic Analysis",
+  title: "DSC Monorepo Template",
   description: "Data science and intelligence application",
 }
 
