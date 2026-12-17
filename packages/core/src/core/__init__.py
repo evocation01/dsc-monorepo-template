@@ -1,4 +1,4 @@
-"""Core utilities for the Aegis Baltic Analysis monorepo.
+"""Core utilities for the DSC Monorepo Template monorepo.
 
 Provides device selection (MPS/CUDA/CPU), finite-loss assertions,
 DuckDB bounded-memory connections, typed configuration loaders,

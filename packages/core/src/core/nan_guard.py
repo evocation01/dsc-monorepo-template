@@ -4,7 +4,7 @@ Provides fast failure detection when a loss (or any intermediate tensor)
 contains NaN or infinite values, preventing silent divergence during
 MPS/CPU training steps. Implements the guardrail of checking
 ``torch.isfinite(loss).all()`` every training step as required by the
-Aegis Baltic Analysis MPS training discipline.
+DSC Monorepo Template MPS training discipline.
 """
 
 from __future__ import annotations

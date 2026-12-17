@@ -17,19 +17,19 @@ __all__ = ["AppSettings"]
 class AppSettings(BaseSettings):
     """Typed application settings loaded from environment variables.
 
-    Environment variables use the ``AEGIS_`` prefix, e.g.
-    ``AEGIS_APP_NAME=aegis-baltic-analysis``.
+    Environment variables use the ``DSC_`` prefix, e.g.
+    ``DSC_APP_NAME=dsc-monorepo-template``.
     """
 
     model_config = SettingsConfigDict(
-        env_prefix="AEGIS_",
+        env_prefix="DSC_",
         env_file=".env",
         env_file_encoding="utf-8",
         extra="ignore",
     )
 
     app_name: str = Field(
-        default="aegis-baltic-analysis",
+        default="dsc-monorepo-template",
         description="Application name used for logging and metrics.",
     )
     log_level: str = Field(

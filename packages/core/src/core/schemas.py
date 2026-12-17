@@ -1,6 +1,6 @@
 """Pandera DataFrameModel schemas for typed data validation.
 
-Defines typed DataFrame schemas for the Aegis Baltic Analysis data
+Defines typed DataFrame schemas for the DSC Monorepo Template data
 pipeline. All data is synthetic; no real vessel or member data appears
 in these schemas.
 """
