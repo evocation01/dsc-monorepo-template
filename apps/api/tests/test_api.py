@@ -1,4 +1,4 @@
-"""Smoke tests for the Aegis API."""
+"""Smoke tests for the DSC Monorepo Template API."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ def test_root_endpoint() -> None:
     response = client.get("/")
     assert response.status_code == 200
     data = response.json()
-    assert data == {"message": "Aegis Baltic Analysis API is running"}
+    assert data == {"message": "DSC Monorepo Template API is running"}
 
 
 def test_health_endpoint() -> None:
@@ -75,4 +75,4 @@ def test_app_has_correct_title() -> None:
     """Test the FastAPI app has the correct title."""
     from api.main import app
 
-    assert app.title == "Aegis Baltic Analysis API"
+    assert app.title == "DSC Monorepo Template API"

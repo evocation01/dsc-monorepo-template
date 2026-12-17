@@ -1,4 +1,4 @@
-"""FastAPI application for Aegis Baltic Analysis.
+"""FastAPI application for DSC Monorepo Template.
 
 Provides root, health, and vessel endpoints for the data science and
 intelligence application backend.
@@ -13,7 +13,7 @@ from api.routers.health import router as health_router
 from api.routers.vessels import router as vessels_router
 
 app = FastAPI(
-    title="Aegis Baltic Analysis API",
+    title="DSC Monorepo Template API",
     description="Data science and intelligence application backend",
     version="0.1.0",
 )
@@ -32,7 +32,7 @@ async def root() -> dict[str, str]:
         A message indicating the API is running.
 
     """
-    return {"message": "Aegis Baltic Analysis API is running"}
+    return {"message": "DSC Monorepo Template API is running"}
 
 
 def openapi(path: str = "openapi.json") -> None:

@@ -1,1 +1,1 @@
-"""API router modules for the Aegis Baltic Analysis FastAPI application."""
+"""API router modules for the DSC Monorepo Template FastAPI application."""
