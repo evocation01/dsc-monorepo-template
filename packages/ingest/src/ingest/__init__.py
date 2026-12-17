@@ -1,4 +1,4 @@
-"""Data ingestion package for the Aegis Baltic Analysis monorepo.
+"""Data ingestion package for the DSC Monorepo Template monorepo.
 
 Provides rate-limited async HTTP clients, DuckDB out-of-core streaming
 pipelines, and Hive-partitioned Parquet writers.

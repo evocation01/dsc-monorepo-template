@@ -1,6 +1,6 @@
 # packages/ingest
 
-Data ingestion package for the Aegis Baltic Analysis monorepo.
+Data ingestion package for the DSC Monorepo Template monorepo.
 
 ## Overview
 

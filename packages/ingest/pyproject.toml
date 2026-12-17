@@ -1,7 +1,7 @@
 [project]
 name = "ingest"
 version = "0.1.0"
-description = "Data ingestion package for the Aegis Baltic Analysis monorepo"
+description = "Data ingestion package for the DSC Monorepo Template"
 requires-python = ">=3.12"
 dependencies = [
   "core",
