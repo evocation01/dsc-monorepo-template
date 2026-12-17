@@ -1,7 +1,7 @@
 """Pydantic-like typed configuration loaders from environment variables.
 
 Loads all system configuration via :class:`pydantic_settings.BaseSettings`
-from environment variables prefixed with ``AEGIS_``. Nothing is hardcoded
+from environment variables prefixed with ``DSC_``. Nothing is hardcoded
 here that should be secret; every sensitive value must come from the
 environment (``.env`` files are excluded via :file:`.gitignore`).
 """
