@@ -1,4 +1,4 @@
-# Pipeline validation continue: execution report
+# Rename aegis-baltic-analysis to dsc-monorepo-template: execution report
 
 Finished: 2026-12-17 21:55 (Istanbul, UTC+3)
 
