@@ -1,6 +1,6 @@
 # Root README
 
-# aegis-baltic-analysis
+# dsc-monorepo-template
 
 A monorepo template for a data science and intelligence application targeting
 Apple Silicon (M4, 16 GB RAM, macOS) locally and Linux CUDA in cloud

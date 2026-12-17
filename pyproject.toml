@@ -1,11 +1,11 @@
 [project]
-name = "aegis-baltic-analysis"
+name = "dsc-monorepo-template"
 version = "0.0.0"
 description = "Data science and intelligence application monorepo for Apple Silicon and Linux CUDA"
 requires-python = ">=3.12"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Aegis Baltic Analysis" }]
+authors = [{ name = "DSC Monorepo Template" }]
 
 [tool.uv.workspace]
 members = [
@@ -154,5 +154,5 @@ filterwarnings = [
 [tool.poe.tasks]
 format = "uv run ruff format"
 test = "uv run pytest"
-export-openapi = "uv run --project apps/api python -m api.openapi"
+export-openapi = "uv run --project apps/api python -m api.openapi apps/api/openapi.json"
 check = { shell = "uv run ruff format --check && uv run ruff check && uv run basedpyright" }
