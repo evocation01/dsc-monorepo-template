@@ -1,5 +1,9 @@
 ---
 lockfileVersion: '9.0'
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
 
 importers:
 
@@ -174,8 +178,11 @@ snapshots:
       '@pnpm/exe.win32-arm64': 12.29.0
       '@pnpm/exe.win32-x64': 12.29.0
 
----
 lockfileVersion: '9.0'
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
 
 settings:
   autoInstallPeers: true
