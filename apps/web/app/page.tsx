@@ -19,7 +19,7 @@ export default function HomePage(): ReactElement {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-4">
       <div className="max-w-2xl w-full bg-card rounded-xl border border-border p-6 shadow-sm">
-        <h1 className="text-2xl font-semibold">Aegis Baltic Analysis</h1>
+        <h1 className="text-2xl font-semibold">DSC Monorepo Template</h1>
         <p className="mt-2 text-muted-foreground">
           Data science and intelligence application - Next.js App Router frontend
         </p>

@@ -5,7 +5,7 @@ import HomePage from "./page"
 describe("HomePage", () => {
   it("renders the heading", () => {
     render(<HomePage />)
-    expect(screen.getByText("Aegis Baltic Analysis")).toBeInTheDocument()
+    expect(screen.getByText("DSC Monorepo Template")).toBeInTheDocument()
   })
 
   it("renders unknown device when navigator is not available", () => {
